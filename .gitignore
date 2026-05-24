@@ -1,0 +1,29 @@
+# Datos (vienen de Drive)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/postprocessed/*
+!data/postprocessed/.gitkeep
+data/monitoring/*
+!data/monitoring/.gitkeep
+data/replica/s3/*
+!data/replica/s3/.gitkeep
+data/replica/athena/*
+!data/replica/athena/.gitkeep
+data/replica/onpremise/*
+!data/replica/onpremise/.gitkeep
+
+# Artefactos de MLflow
+mlruns/
+mlartifacts/
+
+# Entornos y caché
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+venv/
