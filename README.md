@@ -82,3 +82,7 @@ Durante la inferencia se calculan dos métricas de drift contra el train de refe
 - PSI de la distribución de `grupo_ejec_tlv`.
 
 Si alguna supera 0.25 el pipeline relanza el entrenamiento y vuelve a inferenciar. El límite de reintentos por ejecución se controla con `--max-retrain`.
+
+## Dirección Repositorio
+
+- <https://github.com/fabrizziocht/pipeline-ml-e2e.git>
